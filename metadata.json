@@ -1,0 +1,6 @@
+{
+  "name": "SkillSwap",
+  "description": "Teach One. Learn One. Grow Together. An AI-powered peer-to-peer student skill exchange ecosystem guided by Vedha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
